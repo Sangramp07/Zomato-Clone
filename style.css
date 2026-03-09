@@ -1,0 +1,296 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #e40808;
+  padding: 40px;
+}
+
+/* Filter Bar Container */
+.head {
+  display: flex;
+  gap: 15px;
+  align-self: center;
+  justify-self: center;
+  flex-wrap: wrap;
+  background: #d6cfcf;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border-color: #030503;
+  box-shadow: 3 4px 15px rgba(0, 0, 0, 0.05);
+  width: fit-content;
+}
+
+/* Buttons */
+.head button {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: 1px solid #030000;
+  background-color: rgb(143, 130, 130);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.head button:hover {
+  background-color: #ff4d4d;
+  color: rgb(0, 0, 0);
+  border-color: #ff4d4d;
+  transform: translateY(-2px);
+}
+
+/* Active Click Effect */
+.head button:active {
+  transform: scale(0.95);
+}
+
+/* Optional: Special Styling for Rating Button */
+.rating {
+  background-color: #e8f5e9;
+  border: 1px solid #4caf50;
+  color: #030503;
+}
+
+.rating:hover {
+  background-color: #4caf50;
+  color: rgb(0, 0, 0);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f8f8f8;
+  padding: 40px;
+}
+
+/* Filter Bar Container */
+.head {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  width: fit-content;
+}
+
+/* Buttons */
+.head button {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: 1px solid #e0e0e0;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.head button:hover {
+  background-color: #ff4d4d;
+  color: white;
+  border-color: #ff4d4d;
+  transform: translateY(-2px);
+}
+
+/* Active Click Effect */
+.head button:active {
+  transform: scale(0.95);
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #e23744;
+}
+
+/* Grid container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Content */
+.card-content {
+  padding: 15px;
+}
+
+/* Header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rating {
+  background-color: #267e3e;
+  color: rgb(0, 0, 0);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* Footer */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 6px;
+}
+
+/* Location */
+.card-location {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #777;
+}
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  z-index: 99;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px;
+  background: white;
+  border-radius: 12px;
+  display: none;
+  flex-direction: column;
+  z-index: 100;
+}
+
+/* Header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.close-btn {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Body */
+.modal-body {
+  display: flex;
+  height: 350px;
+}
+
+.sidebar {
+  width: 200px;
+  background: #f5f5f5;
+  padding: 15px;
+}
+
+.sidebar div {
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.sidebar .active {
+  color: #e23744;
+  font-weight: bold;
+}
+
+/* Right Content */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.content label {
+  display: block;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+/* Footer */
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border-top: 1px solid #eee;
+}
+
+.apply-btn {
+  background: #e23744;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

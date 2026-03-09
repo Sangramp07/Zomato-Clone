@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zomato Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">Zomato</h1>
+  <div class="head"> <button class="Filters">Filters</button> <button class="Offers">Offers</button> <button class="rating">rating 4.5+</button> <button class="Alcohol">Alcohol</button> <button class="Open">Open Now</button> </div>
+  <!-- Open Filter Button -->
+<button id="openFilterBtn">Filters</button>
+
+<!-- Overlay -->
+<div id="overlay" class="overlay"></div>
+
+<!-- Filter Modal -->
+<div id="filterModal" class="modal">
+
+  <div class="modal-header">
+    <h2>Filters</h2>
+    <span id="closeFilterBtn" class="close-btn">&times;</span>
+  </div>
+
+  <div class="modal-body">
+
+    <div class="sidebar">
+      <div class="active">Sort by</div>
+      <div>Cuisines</div>
+      <div>Rating</div>
+      <div>Cost for two</div>
+      <div>More filters</div>
+    </div>
+
+    <div class="content">
+
+      <h3>Sort by</h3>
+
+      <label>
+        <input type="radio" name="sort" value="popularity" checked>
+        Popularity
+      </label>
+
+      <label>
+        <input type="radio" name="sort" value="rating">
+        Rating: High to Low
+      </label>
+
+      <label>
+        <input type="radio" name="sort" value="lowCost">
+        Cost: Low to High
+      </label>
+
+      <label>
+        <input type="radio" name="sort" value="highCost">
+        Cost: High to Low
+      </label>
+
+      <label>
+        <input type="radio" name="sort" value="distance">
+        Distance
+      </label>
+
+    </div>
+
+  </div>
+
+  <div class="modal-footer">
+    <button id="clearBtn">Clear all</button>
+    <button id="applyBtn" class="apply-btn">Apply</button>
+  </div>
+
+</div>
+
+  <div id="root" class="container">
+
+    <!-- Example Static Card (For Testing CSS) -->
+    <div class="card">
+      <img src="Images/first.jpeg" alt="Restaurant Image">
+
+      <div class="card-content">
+
+        <!-- Header -->
+        <div class="card-header">
+          <h3>Spice Garden</h3>
+          <div class="rating">4.2 ⭐</div>
+        </div>
+
+        <!-- Footer -->
+        <div class="card-footer">
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- Location -->
+        <div class="card-location">
+          <span></span>
+          <span>3.5 km</span>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

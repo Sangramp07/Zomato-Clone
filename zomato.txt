@@ -1,0 +1,1805 @@
+{
+    "sections": {
+        "SECTION_SEARCH_RESULT": [
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 22302769,
+                    "name": "Coffee Nation",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/chains\/7\/18591637\/b19fc7f9dda51ad9fe59996cd84f523b_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/chains\/7\/18591637\/b19fc7f9dda51ad9fe59996cd84f523b_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/chains\/7\/18591637\/03b7713a04cd53b07bae6181b429d239_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.5",
+                        "rating_text": "4.5",
+                        "rating_subtitle": "Excellent",
+                        "rating_color": "3F7E00",
+                        "votes": "158",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.5",
+                                "reviewCount": "158",
+                                "reviewTextSmall": "158 Reviews",
+                                "subtext": "158 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.5",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "800"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "",
+                                "reviewCount": "0",
+                                "reviewTextSmall": "0 Reviews",
+                                "subtext": "Does not offer Delivery",
+                                "color": "",
+                                "ratingV2": "-",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "100"
+                                },
+                                "textColorV2": {
+                                    "type": "green",
+                                    "tint": "500"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b91,700 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9700 for one"
+                    },
+                    "locality": {
+                        "name": "Aundh, Pune",
+                        "address": "Ground 10, 1, Sr 127\/1A, ITI Rd, Sahil Park, Sanewadi, Aundh, Pune",
+                        "localityUrl": "pune\/aundh-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/cafes\/",
+                            "name": "Cafe"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTA0MFwiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/coffee\/",
+                            "name": "Coffee"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/beverages\/",
+                            "name": "Beverages"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/continental\/",
+                            "name": "Continental"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b91,700 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 10,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "10% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/coffee-nation-aundh\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "6.5 km",
+                "isPromoted": true,
+                "promotedText": "Promoted",
+                "trackingData": [
+                    {
+                        "table_name": "jadtracking",
+                        "payload": "{\"banner_id\":\"9586625\",\"bzone\":\"0\",\"campaign_id\":\"18563523\",\"category_id\":\"1\",\"location_type\":\"city\",\"location_id\":\"5\",\"display_page\":\"dineout_home\",\"entity_type\":\"RESTAURANT\",\"entity_id\":\"22302769\",\"isNewAd\":\"109\",\"ad_position\":\"58\",\"slider_position\":\"58\",\"slider_sequence\":\"58\",\"creative_id\":\"0\",\"collection_id\":\"0\",\"data\":\"{\\\"type\\\":\\\"boost\\\",\\\"original_rank\\\":348,\\\"boosted_rank\\\":58,\\\"ordering_parameter_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0\\\",\\\"distance\\\":\\\"6.863607406616211\\\",\\\"organic_ctr\\\":\\\"0.052974\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"popularity_score_source\\\":\\\"default\\\",\\\"target_left\\\":\\\"928\\\"},\\\"ordering_parameter_normalised_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0\\\",\\\"cost_per_unit\\\":\\\"0.4869159674868391\\\",\\\"distance\\\":\\\"0.39753240263530737\\\",\\\"organic_ctr\\\":\\\"0.38667611065202856\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"target_left\\\":\\\"0.04547467887199173\\\"},\\\"search_id\\\":\\\"5f2c958c-148f-498e-a358-10d428d8d9e7\\\",\\\"section_name\\\":\\\"more\\\",\\\"total_score\\\":0.2878805161605123}\",\"subzone_id\":\"0\",\"flink_display_page\":\"dineout_home\"}",
+                        "event_names": {
+                            "tap": "{\"action\":\"click\"}",
+                            "impression": "{\"action\":\"impression\"}",
+                            "served": "{\"action\":\"serve\"}"
+                        }
+                    },
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"metadata\":{\"is_ad\":\"true\"},\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"22302769\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":58}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 20590020,
+                    "name": "Intactu",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/0\/20590020\/50afc08b5e56ba3543eca1b943f8e95f_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/0\/20590020\/50afc08b5e56ba3543eca1b943f8e95f_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/0\/20590020\/db1cb614400a1f3a81bd33aaee298b64_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.0",
+                        "rating_text": "4.0",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "3,290",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.2",
+                                "reviewCount": "2,828",
+                                "reviewTextSmall": "2,828 Reviews",
+                                "subtext": "2,828 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.2",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "3.8",
+                                "reviewCount": "462",
+                                "reviewTextSmall": "462 Reviews",
+                                "subtext": "462 Delivery Reviews",
+                                "color": "#E23744",
+                                "ratingV2": "3.8",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "600"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b91,800 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9750 for one"
+                    },
+                    "locality": {
+                        "name": "Hinjawadi, Pune",
+                        "address": "247 & 250, Ground 1, Hinjawadi Phase 2 Road, Rajiv Gandhi Infotech Park, Hinjawadi, Pune",
+                        "localityUrl": "pune\/hinjawadi-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/north-indian\/",
+                            "name": "North Indian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiN1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/biryani\/",
+                            "name": "Biryani"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/mughlai\/",
+                            "name": "Mughlai"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/pizza\/",
+                            "name": "Pizza"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTA2NFwiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/pasta\/",
+                            "name": "Pasta"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/italian\/",
+                            "name": "Italian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/fast-food\/",
+                            "name": "Fast Food"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/desserts\/",
+                            "name": "Desserts"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b91,800 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 45,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "45% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/intactu-hinjawadi\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "16.8 km",
+                "isPromoted": false,
+                "promotedText": "",
+                "trackingData": [
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"20590020\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":59}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 19795141,
+                    "name": "Code - The Speakeasy Bar",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/1\/19795141\/af88eb6de9e87476060f5f212e4a6146_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/1\/19795141\/af88eb6de9e87476060f5f212e4a6146_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/1\/19795141\/91dd2a39b685ae4280528a8fc4469ebc_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.2",
+                        "rating_text": "4.2",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "2,680",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.3",
+                                "reviewCount": "1,574",
+                                "reviewTextSmall": "1,574 Reviews",
+                                "subtext": "1,574 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.3",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "4.1",
+                                "reviewCount": "1,106",
+                                "reviewTextSmall": "1,106 Reviews",
+                                "subtext": "1,106 Delivery Reviews",
+                                "color": "#E23744",
+                                "ratingV2": "4.1",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b91,500 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9600 for one"
+                    },
+                    "locality": {
+                        "name": "Kothrud, Pune",
+                        "address": "1st Floor, Rahul Complex, Paud Road, Near Krishna Hospital, Kothrud, Pune",
+                        "localityUrl": "pune\/kothrud-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/north-indian\/",
+                            "name": "North Indian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/chinese\/",
+                            "name": "Chinese"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/continental\/",
+                            "name": "Continental"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/fast-food\/",
+                            "name": "Fast Food"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiN1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/biryani\/",
+                            "name": "Biryani"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/beverages\/",
+                            "name": "Beverages"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b91,500 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 25,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "25% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/code-the-speakeasy-bar-kothrud\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "4.9 km",
+                "isPromoted": true,
+                "promotedText": "Promoted",
+                "trackingData": [
+                    {
+                        "table_name": "jadtracking",
+                        "payload": "{\"banner_id\":\"9482565\",\"bzone\":\"0\",\"campaign_id\":\"18459256\",\"category_id\":\"1\",\"location_type\":\"city\",\"location_id\":\"5\",\"display_page\":\"dineout_home\",\"entity_type\":\"RESTAURANT\",\"entity_id\":\"19795141\",\"isNewAd\":\"34\",\"ad_position\":\"60\",\"slider_position\":\"60\",\"slider_sequence\":\"60\",\"creative_id\":\"0\",\"collection_id\":\"0\",\"data\":\"{\\\"type\\\":\\\"boost\\\",\\\"original_rank\\\":295,\\\"boosted_rank\\\":60,\\\"ordering_parameter_value\\\":{\\\"ads_ctr\\\":\\\"0.033883\\\",\\\"cost_for_two_ctr\\\":\\\"0.031415\\\",\\\"distance\\\":\\\"4.907803535461426\\\",\\\"organic_ctr\\\":\\\"0.003841\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"popularity_score_source\\\":\\\"default\\\",\\\"target_left\\\":\\\"475\\\"},\\\"ordering_parameter_normalised_value\\\":{\\\"ads_ctr\\\":\\\"0.6705521472392639\\\",\\\"cost_for_two_ctr\\\":\\\"0.3844882872738844\\\",\\\"cost_per_unit\\\":\\\"0.1281933960499544\\\",\\\"distance\\\":\\\"0.6472718779399409\\\",\\\"organic_ctr\\\":\\\"0\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"target_left\\\":\\\"0.023180274619813968\\\"},\\\"search_id\\\":\\\"5f2c958c-148f-498e-a358-10d428d8d9e7\\\",\\\"section_name\\\":\\\"more\\\",\\\"total_score\\\":0.28325428594272484}\",\"subzone_id\":\"0\",\"flink_display_page\":\"dineout_home\"}",
+                        "event_names": {
+                            "tap": "{\"action\":\"click\"}",
+                            "impression": "{\"action\":\"impression\"}",
+                            "served": "{\"action\":\"serve\"}"
+                        }
+                    },
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"metadata\":{\"is_ad\":\"true\"},\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"19795141\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":60}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 21740164,
+                    "name": "Flo - The Brewing Club",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/images\/res_avatar_476_320_1x_new.png",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/images\/res_avatar_476_320_1x_new.png?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": false
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.1",
+                        "rating_text": "4.1",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "635",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.1",
+                                "reviewCount": "635",
+                                "reviewTextSmall": "635 Reviews",
+                                "subtext": "635 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.1",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "",
+                                "reviewCount": "0",
+                                "reviewTextSmall": "0 Reviews",
+                                "subtext": "Does not offer Delivery",
+                                "color": "",
+                                "ratingV2": "-",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "100"
+                                },
+                                "textColorV2": {
+                                    "type": "green",
+                                    "tint": "500"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b93,000 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b91,200 for one"
+                    },
+                    "locality": {
+                        "name": "Hinjawadi, Pune",
+                        "address": "Rajiv Gandhi Infotech Park, Phase 1, Vibgyor School Road, Near Spark Minda Technical Centre, Hinjawadi, Pune",
+                        "localityUrl": "pune\/hinjawadi-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjI3XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/bar-food\/",
+                            "name": "Bar Food"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/chinese\/",
+                            "name": "Chinese"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/pizza\/",
+                            "name": "Pizza"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiN1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/biryani\/",
+                            "name": "Biryani"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b93,000 for two"
+                    }
+                },
+                "order": [],
+                "gold": [],
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/flo-the-brewing-club-hinjawadi\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "16.1 km",
+                "isPromoted": false,
+                "promotedText": "",
+                "trackingData": [
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"21740164\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":61}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 19972816,
+                    "name": "Affairs - The Bar",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/chains\/6\/19972816\/79ae7c563b789afd2e450e0ce7e8c894_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/chains\/6\/19972816\/79ae7c563b789afd2e450e0ce7e8c894_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/6\/19972816\/c1be3a419ceab6e991b8c23f662384ab_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.2",
+                        "rating_text": "4.2",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "2,846",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.2",
+                                "reviewCount": "2,846",
+                                "reviewTextSmall": "2,846 Reviews",
+                                "subtext": "2,846 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.2",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "",
+                                "reviewCount": "0",
+                                "reviewTextSmall": "0 Reviews",
+                                "subtext": "Does not offer Delivery",
+                                "color": "",
+                                "ratingV2": "-",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "100"
+                                },
+                                "textColorV2": {
+                                    "type": "green",
+                                    "tint": "500"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b92,500 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b91,000 for one"
+                    },
+                    "locality": {
+                        "name": "Kalyani Nagar, Pune",
+                        "address": "Mulik Capital, Kalyani Nagar, Pune",
+                        "localityUrl": "pune\/kalyani-nagar-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/north-indian\/",
+                            "name": "North Indian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/continental\/",
+                            "name": "Continental"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiM1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/asian\/",
+                            "name": "Asian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/pizza\/",
+                            "name": "Pizza"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTc4XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/kebab\/",
+                            "name": "Kebab"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiN1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/biryani\/",
+                            "name": "Biryani"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/desserts\/",
+                            "name": "Desserts"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/beverages\/",
+                            "name": "Beverages"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b92,500 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 25,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "25% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/affairs-the-bar-kalyani-nagar\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "6.1 km",
+                "isPromoted": true,
+                "promotedText": "Promoted",
+                "trackingData": [
+                    {
+                        "table_name": "jadtracking",
+                        "payload": "{\"banner_id\":\"9527058\",\"bzone\":\"0\",\"campaign_id\":\"18503818\",\"category_id\":\"1\",\"location_type\":\"city\",\"location_id\":\"5\",\"display_page\":\"dineout_home\",\"entity_type\":\"RESTAURANT\",\"entity_id\":\"19972816\",\"isNewAd\":\"109\",\"ad_position\":\"62\",\"slider_position\":\"62\",\"slider_sequence\":\"62\",\"creative_id\":\"0\",\"collection_id\":\"0\",\"data\":\"{\\\"type\\\":\\\"boost\\\",\\\"original_rank\\\":121,\\\"boosted_rank\\\":62,\\\"ordering_parameter_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0.026119\\\",\\\"distance\\\":\\\"6.219058990478516\\\",\\\"organic_ctr\\\":\\\"0.048252\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"popularity_score_source\\\":\\\"default\\\",\\\"target_left\\\":\\\"6142\\\"},\\\"ordering_parameter_normalised_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0.3196705260323599\\\",\\\"cost_per_unit\\\":\\\"0.4739264983092907\\\",\\\"distance\\\":\\\"0.47983573868485613\\\",\\\"organic_ctr\\\":\\\"0.3495140282532563\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"target_left\\\":\\\"0.3020817953639451\\\"},\\\"search_id\\\":\\\"5f2c958c-148f-498e-a358-10d428d8d9e7\\\",\\\"section_name\\\":\\\"more\\\",\\\"total_score\\\":0.27894080894414996}\",\"subzone_id\":\"0\",\"flink_display_page\":\"dineout_home\"}",
+                        "event_names": {
+                            "tap": "{\"action\":\"click\"}",
+                            "impression": "{\"action\":\"impression\"}",
+                            "served": "{\"action\":\"serve\"}"
+                        }
+                    },
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"metadata\":{\"is_ad\":\"true\"},\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"19972816\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":62}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 21557145,
+                    "name": "Bastian Empire",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/5\/21557145\/cf8353dbcf4051a75156ce0d0b52f9cb_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/5\/21557145\/cf8353dbcf4051a75156ce0d0b52f9cb_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": false
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "3.5",
+                        "rating_text": "3.5",
+                        "rating_subtitle": "Good",
+                        "rating_color": "9ACD32",
+                        "votes": "710",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "3.5",
+                                "reviewCount": "710",
+                                "reviewTextSmall": "710 Reviews",
+                                "subtext": "710 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "3.5",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "500"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "",
+                                "reviewCount": "0",
+                                "reviewTextSmall": "0 Reviews",
+                                "subtext": "Does not offer Delivery",
+                                "color": "",
+                                "ratingV2": "-",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "100"
+                                },
+                                "textColorV2": {
+                                    "type": "green",
+                                    "tint": "500"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b94,000 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b91,600 for one"
+                    },
+                    "locality": {
+                        "name": "Koregaon Park, Pune",
+                        "address": "36, Westin, Mundhwa Road, Ghorpadi, Koregaon Park, Pune",
+                        "localityUrl": "pune\/koregaon-park-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODNcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/sea-food\/",
+                            "name": "Seafood"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiM1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/asian\/",
+                            "name": "Asian"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b94,000 for two"
+                    }
+                },
+                "order": [],
+                "gold": [],
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/bastian-empire-koregaon-park\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "5.6 km",
+                "isPromoted": false,
+                "promotedText": "",
+                "trackingData": [
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"21557145\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":63}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 21430289,
+                    "name": "Sasson Global Kitchen & Bar",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/9\/21430289\/9b07e3e2ebd8b21327c3a037f9aa22bd_o2_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/9\/21430289\/9b07e3e2ebd8b21327c3a037f9aa22bd_o2_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/9\/21430289\/9b07e3e2ebd8b21327c3a037f9aa22bd_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.1",
+                        "rating_text": "4.1",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "613",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.4",
+                                "reviewCount": "528",
+                                "reviewTextSmall": "528 Reviews",
+                                "subtext": "528 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.4",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "3.8",
+                                "reviewCount": "85",
+                                "reviewTextSmall": "85 Reviews",
+                                "subtext": "85 Delivery Reviews",
+                                "color": "#E23744",
+                                "ratingV2": "3.8",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "600"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b92,000 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9800 for one"
+                    },
+                    "locality": {
+                        "name": "Hadapsar, Pune",
+                        "address": "Plot 402 S 157\/158 Amar Cottage Bhosale Nagar, Hadapsar, Pune",
+                        "localityUrl": "pune\/hadapsar-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/continental\/",
+                            "name": "Continental"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/pizza\/",
+                            "name": "Pizza"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiOTk4XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/salad\/",
+                            "name": "Salad"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTc3XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/sushi\/",
+                            "name": "Sushi"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTA2NFwiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/pasta\/",
+                            "name": "Pasta"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/desserts\/",
+                            "name": "Desserts"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/beverages\/",
+                            "name": "Beverages"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b92,000 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 20,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "20% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/sasson-global-kitchen-bar-hadapsar\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "7.9 km",
+                "isPromoted": true,
+                "promotedText": "Promoted",
+                "trackingData": [
+                    {
+                        "table_name": "jadtracking",
+                        "payload": "{\"banner_id\":\"9597012\",\"bzone\":\"0\",\"campaign_id\":\"18573976\",\"category_id\":\"1\",\"location_type\":\"city\",\"location_id\":\"5\",\"display_page\":\"dineout_home\",\"entity_type\":\"RESTAURANT\",\"entity_id\":\"21430289\",\"isNewAd\":\"109\",\"ad_position\":\"64\",\"slider_position\":\"64\",\"slider_sequence\":\"64\",\"creative_id\":\"0\",\"collection_id\":\"0\",\"data\":\"{\\\"type\\\":\\\"boost\\\",\\\"original_rank\\\":363,\\\"boosted_rank\\\":64,\\\"ordering_parameter_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0.036691\\\",\\\"distance\\\":\\\"7.7176055908203125\\\",\\\"organic_ctr\\\":\\\"0.011394\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"popularity_score_source\\\":\\\"default\\\",\\\"target_left\\\":\\\"4818\\\"},\\\"ordering_parameter_normalised_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0.4490612684502974\\\",\\\"cost_per_unit\\\":\\\"0.4024844178327747\\\",\\\"distance\\\":\\\"0.2884841173855626\\\",\\\"organic_ctr\\\":\\\"0.05944201786487231\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"target_left\\\":\\\"0.23692110832225996\\\"},\\\"search_id\\\":\\\"5f2c958c-148f-498e-a358-10d428d8d9e7\\\",\\\"section_name\\\":\\\"more\\\",\\\"total_score\\\":0.27524093069176286}\",\"subzone_id\":\"0\",\"flink_display_page\":\"dineout_home\"}",
+                        "event_names": {
+                            "tap": "{\"action\":\"click\"}",
+                            "impression": "{\"action\":\"impression\"}",
+                            "served": "{\"action\":\"serve\"}"
+                        }
+                    },
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"metadata\":{\"is_ad\":\"true\"},\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"21430289\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":64}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 21269598,
+                    "name": "Gather",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/8\/21269598\/1eec502e773163ed9ed7caea1f2f28ec_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/8\/21269598\/1eec502e773163ed9ed7caea1f2f28ec_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/8\/21269598\/a5adc01d0135c02ffc65e36558e1cf93_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.6",
+                        "rating_text": "4.6",
+                        "rating_subtitle": "Excellent",
+                        "rating_color": "3F7E00",
+                        "votes": "3,285",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.8",
+                                "reviewCount": "2,818",
+                                "reviewTextSmall": "2,818 Reviews",
+                                "subtext": "2,818 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.8",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "800"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "4.4",
+                                "reviewCount": "467",
+                                "reviewTextSmall": "467 Reviews",
+                                "subtext": "467 Delivery Reviews",
+                                "color": "#E23744",
+                                "ratingV2": "4.4",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b92,000 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9800 for one"
+                    },
+                    "locality": {
+                        "name": "Law College Road, Pune",
+                        "address": "Shop 6, 7, 8, Ground Floor, H.825\/ A, Law College Road, Karve Road, Law College Road, Pune",
+                        "localityUrl": "pune\/law-college-road-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAxOFwiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/modern-indian\/",
+                            "name": "Modern Indian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/italian\/",
+                            "name": "Italian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTA0MFwiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/coffee\/",
+                            "name": "Coffee"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiOTk4XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/salad\/",
+                            "name": "Salad"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNzBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/mediterranean\/",
+                            "name": "Mediterranean"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b92,000 for two"
+                    }
+                },
+                "order": [],
+                "gold": [],
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/gather-law-college-road\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "2.8 km",
+                "isPromoted": false,
+                "promotedText": "",
+                "trackingData": [
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"21269598\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":65}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 19168660,
+                    "name": "SOUL - Neighbour Food Bar",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/0\/19168660\/f28a315f862975b603c4c518592df65f_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/0\/19168660\/f28a315f862975b603c4c518592df65f_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/0\/19168660\/35b2bf22185079b174e157bcf4d725e1_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.4",
+                        "rating_text": "4.4",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "1,318",
+                        "subtext": "REVIEW",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.4",
+                                "reviewCount": "993",
+                                "reviewTextSmall": "993 Reviews",
+                                "subtext": "993 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.4",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "4.3",
+                                "reviewCount": "325",
+                                "reviewTextSmall": "325 Reviews",
+                                "subtext": "325 Delivery Reviews",
+                                "color": "#E23744",
+                                "ratingV2": "4.3",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b91,000 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9400 for one"
+                    },
+                    "locality": {
+                        "name": "Viman Nagar, Pune",
+                        "address": "C20, Solitaire Business Hub, Viman Nagar, Pune",
+                        "localityUrl": "pune\/viman-nagar-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/north-indian\/",
+                            "name": "North Indian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/mughlai\/",
+                            "name": "Mughlai"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTc4XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/kebab\/",
+                            "name": "Kebab"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiN1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/biryani\/",
+                            "name": "Biryani"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/chinese\/",
+                            "name": "Chinese"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/desserts\/",
+                            "name": "Desserts"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b91,000 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 15,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "15% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/soul-neighbour-food-bar-viman-nagar\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "7.7 km",
+                "isPromoted": true,
+                "promotedText": "Promoted",
+                "trackingData": [
+                    {
+                        "table_name": "jadtracking",
+                        "payload": "{\"banner_id\":\"9571080\",\"bzone\":\"0\",\"campaign_id\":\"18547955\",\"category_id\":\"1\",\"location_type\":\"city\",\"location_id\":\"5\",\"display_page\":\"dineout_home\",\"entity_type\":\"RESTAURANT\",\"entity_id\":\"19168660\",\"isNewAd\":\"34\",\"ad_position\":\"66\",\"slider_position\":\"66\",\"slider_sequence\":\"66\",\"creative_id\":\"0\",\"collection_id\":\"0\",\"data\":\"{\\\"type\\\":\\\"boost\\\",\\\"original_rank\\\":126,\\\"boosted_rank\\\":66,\\\"ordering_parameter_value\\\":{\\\"ads_ctr\\\":\\\"0.05053\\\",\\\"cost_for_two_ctr\\\":\\\"0.038035\\\",\\\"distance\\\":\\\"7.744757652282715\\\",\\\"organic_ctr\\\":\\\"0.019216\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"popularity_score_source\\\":\\\"default\\\",\\\"target_left\\\":\\\"1483\\\"},\\\"ordering_parameter_normalised_value\\\":{\\\"ads_ctr\\\":\\\"1\\\",\\\"cost_for_two_ctr\\\":\\\"0.46551048882579\\\",\\\"cost_per_unit\\\":\\\"0.3442810419736511\\\",\\\"distance\\\":\\\"0.28501703068885015\\\",\\\"organic_ctr\\\":\\\"0.12100106244835322\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"target_left\\\":\\\"0.07278901520744131\\\"},\\\"search_id\\\":\\\"5f2c958c-148f-498e-a358-10d428d8d9e7\\\",\\\"section_name\\\":\\\"more\\\",\\\"total_score\\\":0.2715742336496773}\",\"subzone_id\":\"0\",\"flink_display_page\":\"dineout_home\"}",
+                        "event_names": {
+                            "tap": "{\"action\":\"click\"}",
+                            "impression": "{\"action\":\"impression\"}",
+                            "served": "{\"action\":\"serve\"}"
+                        }
+                    },
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"metadata\":{\"is_ad\":\"true\"},\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"19168660\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":66}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 18417624,
+                    "name": "The Sassy Spoon",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/4\/18417624\/2fea92f6c4bd1f95c9b02adf507a70be_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/4\/18417624\/2fea92f6c4bd1f95c9b02adf507a70be_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/4\/18417624\/1ff04cfa14a17da00acf864d170c30d3_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.5",
+                        "rating_text": "4.5",
+                        "rating_subtitle": "Excellent",
+                        "rating_color": "3F7E00",
+                        "votes": "5,345",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.6",
+                                "reviewCount": "3,442",
+                                "reviewTextSmall": "3,442 Reviews",
+                                "subtext": "3,442 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.6",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "800"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "4.4",
+                                "reviewCount": "1,903",
+                                "reviewTextSmall": "1,903 Reviews",
+                                "subtext": "1,903 Delivery Reviews",
+                                "color": "#E23744",
+                                "ratingV2": "4.4",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b91,800 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9750 for one"
+                    },
+                    "locality": {
+                        "name": "Koregaon Park, Pune",
+                        "address": "Sanskriti Lifestyle Complex, Lane 7, Koregaon Park, Pune",
+                        "localityUrl": "pune\/koregaon-park-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzhcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/european\/",
+                            "name": "European"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/continental\/",
+                            "name": "Continental"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMVwiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/american\/",
+                            "name": "American"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiM1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/asian\/",
+                            "name": "Asian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNzBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/mediterranean\/",
+                            "name": "Mediterranean"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTQzXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/health-food\/",
+                            "name": "Healthy Food"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/italian\/",
+                            "name": "Italian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiOTk4XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/salad\/",
+                            "name": "Salad"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b91,800 for two"
+                    }
+                },
+                "order": [],
+                "gold": [],
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/the-sassy-spoon-koregaon-park\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "4.7 km",
+                "isPromoted": false,
+                "promotedText": "",
+                "trackingData": [
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"18417624\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":67}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 19530323,
+                    "name": "Pind Punjab",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/3\/19530323\/83aa3884b4e16db100bcfddb87387d7e_featured_v2.jpg",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/data\/pictures\/3\/19530323\/83aa3884b4e16db100bcfddb87387d7e_featured_v2.jpg?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": "https:\/\/b.zmtcdn.com\/data\/pictures\/3\/19530323\/86e35e49e4f0e74b50eb6c13ad727cc3_o2_featured_v2.jpg"
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.2",
+                        "rating_text": "4.2",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "27K",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.2",
+                                "reviewCount": "454",
+                                "reviewTextSmall": "454 Reviews",
+                                "subtext": "454 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.2",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "4.1",
+                                "reviewCount": "26.6K",
+                                "reviewTextSmall": "26.6K Reviews",
+                                "subtext": "26.6K Delivery Reviews",
+                                "color": "#E23744",
+                                "ratingV2": "4.1",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b91,200 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9500 for one"
+                    },
+                    "locality": {
+                        "name": "Baner, Pune",
+                        "address": "Shop 7, Eleven West By Panchshil, Pan Card Club Road, Opposite Supreme Amadore, Gaon, Baner, Pune",
+                        "localityUrl": "pune\/baner-restaurants"
+                    },
+                    "timing": {
+                        "text": "",
+                        "color": ""
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/north-indian\/",
+                            "name": "North Indian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNzVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/mughlai\/",
+                            "name": "Mughlai"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTc4XCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/kebab\/",
+                            "name": "Kebab"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiN1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/biryani\/",
+                            "name": "Biryani"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/chinese\/",
+                            "name": "Chinese"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/desserts\/",
+                            "name": "Desserts"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/beverages\/",
+                            "name": "Beverages"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b91,200 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 15,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "15% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/pind-punjab-baner\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "8.7 km",
+                "isPromoted": true,
+                "promotedText": "Promoted",
+                "trackingData": [
+                    {
+                        "table_name": "jadtracking",
+                        "payload": "{\"banner_id\":\"9589943\",\"bzone\":\"0\",\"campaign_id\":\"18566848\",\"category_id\":\"1\",\"location_type\":\"city\",\"location_id\":\"5\",\"display_page\":\"dineout_home\",\"entity_type\":\"RESTAURANT\",\"entity_id\":\"19530323\",\"isNewAd\":\"109\",\"ad_position\":\"68\",\"slider_position\":\"68\",\"slider_sequence\":\"68\",\"creative_id\":\"0\",\"collection_id\":\"0\",\"data\":\"{\\\"type\\\":\\\"boost\\\",\\\"original_rank\\\":485,\\\"boosted_rank\\\":68,\\\"ordering_parameter_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0.036928\\\",\\\"distance\\\":\\\"9.026285171508789\\\",\\\"organic_ctr\\\":\\\"0.076741\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"popularity_score_source\\\":\\\"default\\\",\\\"target_left\\\":\\\"7034\\\"},\\\"ordering_parameter_normalised_value\\\":{\\\"ads_ctr\\\":\\\"0\\\",\\\"cost_for_two_ctr\\\":\\\"0.45196191222186866\\\",\\\"cost_per_unit\\\":\\\"0.5388738441970327\\\",\\\"distance\\\":\\\"0.12137689531525604\\\",\\\"organic_ctr\\\":\\\"0.5737221107307285\\\",\\\"popularity_score\\\":\\\"0\\\",\\\"target_left\\\":\\\"0.34598159358236136\\\"},\\\"search_id\\\":\\\"5f2c958c-148f-498e-a358-10d428d8d9e7\\\",\\\"section_name\\\":\\\"more\\\",\\\"total_score\\\":0.26329312585002695}\",\"subzone_id\":\"0\",\"flink_display_page\":\"dineout_home\"}",
+                        "event_names": {
+                            "tap": "{\"action\":\"click\"}",
+                            "impression": "{\"action\":\"impression\"}",
+                            "served": "{\"action\":\"serve\"}"
+                        }
+                    },
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"metadata\":{\"is_ad\":\"true\"},\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"19530323\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":68}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            },
+            {
+                "type": "restaurant",
+                "info": {
+                    "resId": 22119016,
+                    "name": "The Lake House - Amanora",
+                    "image": {
+                        "url": "https:\/\/b.zmtcdn.com\/images\/res_avatar_476_320_1x_new.png",
+                        "urlWithParams": "https:\/\/b.zmtcdn.com\/images\/res_avatar_476_320_1x_new.png?fit=around%7C108%3A108&crop=108%3A108%3B%2A%2C%2A"
+                    },
+                    "o2FeaturedImage": {
+                        "url": false
+                    },
+                    "rating": {
+                        "has_fake_reviews": 0,
+                        "aggregate_rating": "4.4",
+                        "rating_text": "4.4",
+                        "rating_subtitle": "Very Good",
+                        "rating_color": "5BA829",
+                        "votes": "640",
+                        "subtext": "REVIEWS",
+                        "is_new": false
+                    },
+                    "ratingNew": {
+                        "newlyOpenedObj": null,
+                        "suspiciousReviewObj": null,
+                        "ratings": {
+                            "DINING": {
+                                "rating_type": "DINING",
+                                "rating": "4.4",
+                                "reviewCount": "640",
+                                "reviewTextSmall": "640 Reviews",
+                                "subtext": "640 Dining Reviews",
+                                "color": "#1C1C1C",
+                                "ratingV2": "4.4",
+                                "subtitle": "DINING",
+                                "sideSubTitle": "Dining Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "700"
+                                },
+                                "newOnDining": false
+                            },
+                            "DELIVERY": {
+                                "rating_type": "DELIVERY",
+                                "rating": "",
+                                "reviewCount": "0",
+                                "reviewTextSmall": "0 Reviews",
+                                "subtext": "Does not offer Delivery",
+                                "color": "",
+                                "ratingV2": "-",
+                                "subtitle": "DELIVERY",
+                                "sideSubTitle": "Delivery Ratings",
+                                "bgColorV2": {
+                                    "type": "green",
+                                    "tint": "100"
+                                },
+                                "textColorV2": {
+                                    "type": "green",
+                                    "tint": "500"
+                                },
+                                "newOnDelivery": false
+                            }
+                        }
+                    },
+                    "cft": {
+                        "text": "\u20b91,200 for two"
+                    },
+                    "cfo": {
+                        "text": "\u20b9500 for one"
+                    },
+                    "locality": {
+                        "name": "Hadapsar, Pune",
+                        "address": "Amanora Park Town, Hadapsar, Pune",
+                        "localityUrl": "pune\/hadapsar-restaurants"
+                    },
+                    "timing": {
+                        "text": "Opens at 7pm",
+                        "color": "#ab000d"
+                    },
+                    "cuisine": [
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTBcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/north-indian\/",
+                            "name": "North Indian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiM1wiXX0iXQ%3D%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/asian\/",
+                            "name": "Asian"
+                        },
+                        {
+                            "deeplink": "zomato:\/\/search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjVcIl19Il0%3D",
+                            "url": "https:\/\/www.zomato.com\/pune\/restaurants\/chinese\/",
+                            "name": "Chinese"
+                        }
+                    ],
+                    "should_ban_ugc": false,
+                    "costText": {
+                        "text": "\u20b91,200 for two"
+                    }
+                },
+                "order": [],
+                "gold": {
+                    "instant": 10,
+                    "welcome_offer": false,
+                    "gold_offer": false,
+                    "text": "Flat",
+                    "offerValue": "10% OFF",
+                    "isGoldIcon": false
+                },
+                "takeaway": [],
+                "cardAction": {
+                    "text": "",
+                    "clickUrl": "\/pune\/the-lake-house-amanora-hadapsar\/info",
+                    "clickActionDeeplink": ""
+                },
+                "distance": "9 km",
+                "isPromoted": false,
+                "promotedText": "",
+                "trackingData": [
+                    {
+                        "table_name": "zsearch_events_log",
+                        "payload": "{\"entity_type\":\"restaurant\",\"location_id\":\"4306215736965070848\",\"page_type\":\"dineout\",\"app_type\":\"new_web_consumer\",\"section\":\"restaurants\",\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"entity_id\":\"22119016\",\"element_type\":\"listing\",\"location_type\":\"delivery_cell\",\"rank\":69}",
+                        "event_names": {
+                            "tap": "{\"action\":\"tap\"}",
+                            "impression": "{\"action\":\"impression\"}"
+                        }
+                    }
+                ],
+                "allCTA": [],
+                "promoOffer": "",
+                "checkBulkOffers": false,
+                "bulkOffers": [],
+                "isDisabled": false,
+                "bottomContainers": []
+            }
+        ],
+        "SECTION_SEARCH_META_INFO": {
+            "searchMetaData": {
+                "previousSearchParams": "{\"PreviousSearchFilter\":[\"{\\\"category_context\\\":\\\"go_out_home\\\"}\",\"\",\"{\\\"context\\\":\\\"dineout_home\\\"}\"]}",
+                "postbackParams": "{\"search_id\":\"5f2c958c-148f-498e-a358-10d428d8d9e7\",\"solr_offset\":69,\"page\":6,\"total_restaurants_shown\":69,\"total_results_shown\":69}",
+                "totalResults": 14205,
+                "hasMore": true,
+                "getInactive": false
+            }
+        }
+    }
+}
