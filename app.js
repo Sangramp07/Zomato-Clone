@@ -1308,15 +1308,12 @@ function getrestaurant(restaurants){
 
     restaurants.forEach(restaurant => {
 
-        // Create Card
         const card = document.createElement('div');
         card.classList.add('card');
 
-        // Image
         const image = document.createElement("img");
         image.src = `${restaurant.image}.jpeg`;
 
-        // Card Content
         const card_content = document.createElement('div');
         card_content.classList.add('card-content');
 
@@ -1360,7 +1357,6 @@ function getrestaurant(restaurants){
         card_location.appendChild(location);
         card_location.appendChild(distance);
 
-        // Append everything
         card_content.appendChild(card_header);
         card_content.appendChild(card_footer);
         card_content.appendChild(card_location);
@@ -1381,15 +1377,12 @@ document.getElementById("Alcohol").addEventListener('click', () => {
 
 });
 document.getElementById("applyBtn").addEventListener("click", () => {
-
   const selected = document.querySelector('input[name="sort"]:checked').value;
 
   let sorted = [...restaurants];
-
   if (selected === "rating") {
     sorted.sort((a,b) => b.rating - a.rating);
   }
-
   if (selected === "lowCost") {
     sorted.sort((a,b) => a.price_fpr_two - b.price_fpr_two);
   }
@@ -1404,38 +1397,27 @@ document.getElementById("applyBtn").addEventListener("click", () => {
       parseFloat(b.distance_from_customer_house)
     );
   }
-
   if (selected === "popularity") {
-    sorted = restaurants; // default
+    sorted = restaurants; 
   }
-
   getrestaurant(sorted);
   closeModal();
 });
 document.querySelector(".Offers").addEventListener("click", () => {
-
     const sorted = [...restaurants].sort((a, b) => b.offers - a.offers);
-
     getrestaurant(sorted);
 });
 document.querySelector(".rating").addEventListener("click", () => {
-
     const filtered = restaurants.filter(r => r.rating >= 4.5);
-
     getrestaurant(filtered);
 });
 document.querySelector(".Alcohol").addEventListener("click", () => {
-
     const filtered = restaurants.filter(r => r.alcohol === true);
-
     getrestaurant(filtered);
 });
 document.querySelector(".Open").addEventListener("click", () => {
-
     const currentHour = new Date().getHours();
-
     const filtered = restaurants.filter(r => {
-
         if (r.restaurant_open_time < r.restaurant_close_time) {
             return currentHour >= r.restaurant_open_time &&
                    currentHour < r.restaurant_close_time;
