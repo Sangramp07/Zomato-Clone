@@ -46,7 +46,6 @@ const Locations = [
   "Aundh",
   "Camp"
 ];
-
 for(let i=0; i<100;i++){
     const obj = {};
     obj["image"]=images[Math.floor(Math.random()*10)]
@@ -63,16 +62,11 @@ for(let i=0; i<100;i++){
     
     restaurant.push(obj)
 }   
-
 const fs = require("fs");
 
 fs.writeFileSync(
   "restaurants.json",
   JSON.stringify(restaurant, null, 2)
 );
-
+//array is converted into json file
 console.log("JSON file created successfully!");
-
-
-///aray to json conversion
-
